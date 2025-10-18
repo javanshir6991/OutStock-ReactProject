@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ]
+        },
+        "composite": true,
+        "allowJs": true
+    },
+    "include": [
+        "./src/**/*.{js,jsx,ts,tsx}"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "public"
+    ],
+    "files": [
+        "src/App.jsx",
+        "src/main.jsx"
+    ]
+}
